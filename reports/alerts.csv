@@ -1,0 +1,5 @@
+type,source_ip,severity,failed_attempts,timestamp,description
+SSH Brute Force,192.168.1.105,High,5,08:11:12,5 failed login attempts detected from 192.168.1.105
+SSH Brute Force,10.0.0.15,High,5,08:16:10,5 failed login attempts detected from 10.0.0.15
+Suspicious Login,192.168.1.105,Medium,5,08:12:35,Successful login after 5 failed attempts from 192.168.1.105
+Suspicious Login,10.0.0.15,Medium,5,08:23:10,Successful login after 5 failed attempts from 10.0.0.15
